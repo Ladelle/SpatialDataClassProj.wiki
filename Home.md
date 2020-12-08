@@ -1,4 +1,4 @@
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WHAT THIS PROJECT CONSISTED OF. 
+
 
 ## DIFFERENT COMPONENTS:
 * [FRONT END](https://github.com/Ladelle/SpatialDataClassProj/wiki/FRONT-END):  THE VISUALS -- can edit
