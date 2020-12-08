@@ -15,7 +15,7 @@
   * [[B3]]
   * [[B4]]
 
-* [[MORE INFORMATION]]
+### [[MORE INFORMATION]]
  * [[C1]]
  * [[C2]]
  * [[C3]]
