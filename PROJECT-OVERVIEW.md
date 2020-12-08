@@ -12,6 +12,3 @@ BROKEN AND WHAT IS ALL GOOD. -- can edit
 
 
 
-<br><br>
-![multitasking](https://cs2.msutexas.edu/~opsysuser/images/multitask-11qepfr.jpg)
-<br><br>
