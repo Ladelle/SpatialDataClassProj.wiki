@@ -1,1 +1,29 @@
-Welcome to the SpatialDataClassProj wiki!
+One of the earlier problems we needed to solve was connecting cities and roads. The way I tackled it creates a new shapefile with a new line for each city that connects it to the closest roafd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
