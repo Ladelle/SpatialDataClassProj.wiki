@@ -4,39 +4,19 @@
 
 * [[FRONT END ]]
 
-  * [[BEN]]
-  * [[CORBIN]]
-  * [[ESTHER]]
-  * [[KEHINDE]]
-  * [[LADELLE]]
-  * [[MATT]]
-  * [[SAI]]
-
+  * [[EXAMPLE]]
+  
 * [[BACK END]]
-  * [[BEN]]
-  * [[CORBIN]]
-  * [[ESTHER]]
-  * [[KEHINDE]]
-  * [[LADELLE]]
-  * [[MATT]]
-  * [[SAI]]
+  * [[EXAMPLE]]
+  
 
 ### [[MORE INFORMATION]]
   * [[C1]]
-  * [[CORBIN]]
-  * [[ESTHER]]
-  * [[KEHINDE]]
-  * [[LADELLE]]
-  * [[MATT]]
-  * [[SAI]]
+  * [[EXAMPLE]]
+  
 
 ### [[ISSUES TO WORK OUT]]
-  * [[BEN]]
-  * [[CORBIN]]
-  * [[ESTHER]]
-  * [[KEHINDE]]
-  * [[LADELLE]]
-  * [[MATT]]
-  * [[SAI]]
+  * [[EXAMPLE]]
+  
 
 
