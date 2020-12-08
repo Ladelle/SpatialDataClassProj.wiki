@@ -1,38 +1,24 @@
 ## [[Home]]
 
-### [[General]]
-* [[Purpose of An Operating System]]
-* [[Kernel]]
-* [[System Calls]]
-* [[System Programs]]
-
-### [FRONT END]]
-* [[Software]]
-* [[Hardware]]
-]
-
-#### [[BACK END]]
-
-* [[A]]
-* [[B]]
-* [[C]]
-* [[D]]
-* [[E]]
-* [[F]]
-* [[G]]
-* [[H]]
-* [[I]]
-
-### [[Deadlock & Starvation]]
-
-* [[A]]
+### [[PROJECT OVERVIEW]]
+* [[FRONT END ]]
   * [[A1]]
   * [[A2]]
   * [[A3]]
   * [[A4]]
-* [[EXTRA]]
 
-### [[Memory Management]]
+* [[BACK END]]
+ * [[B1]]
+  * [[B2]]
+  * [[B3]]
+  * [[B4]]
 
-#### [[Main Memory]]
+* [[MORE INFORMATION]]
+ * [[C1]]
+ * [[C2]]
+ * [[C3]]
+
+### [[CONCLUSION]]
+
+#### [[ISSUES TO WORK OUT]]
 
