@@ -20,7 +20,11 @@
  * [[C2]]
  * [[C3]]
 
-### [[CONCLUSION]]
 
 #### [[ISSUES TO WORK OUT]]
+ * [[D1]]
+ * [[D2]]
+ * [[D3]]
+
+
 
