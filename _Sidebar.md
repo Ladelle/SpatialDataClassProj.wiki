@@ -5,6 +5,7 @@
 * [[FRONT END ]]
 
   * [[EXAMPLE 1]]
+  * [[MAPBOX STUDIO]]
   
 * [[BACK END]]
   * [[EXAMPLE 2]]
