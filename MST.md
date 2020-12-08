@@ -1,1 +1,3 @@
-We had no success using networkx to create an MST of the road network. It always returned 
+We had no success using networkx to create an MST of the road network. It always returned a full copy of the road network. As an [attempt](https://github.com/BenDiekhoff/5443-Spatial-DS-Diekhoff/blob/master/Assignments/A05/Data/10m_data/mst.py) to create an MST, I had each city find the shortest path to every other city. These paths were then stored in a set with no repetition allowed. Once all shortest paths had been calculated, the program would write a geojson file containing the MST.
+
+It's unknown if this would create an MST as the program was killed by the OS automatically after 70 hours, after all the paths had been calculated and stored, but before the output file was written.
