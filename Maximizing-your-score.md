@@ -1,3 +1,5 @@
+## Overview
+
 When finding a path from any point A to another point B, we needed a method by which we could score the path chosen. Ideally, whatever path was created needed to maximize this score. The three factors that could affect a path's score are 1) the type of road, 2) the number of events occurring within a certain distance outward from the path, and 3) whether the path crosses a body of water. Of these three, we incorporated points 1 and 2 and theorized how point 3 could be integrated. The point values awarded for certain types of roads, events, and water skipping can be determined by programmer, but for our finals week demonstration to Dr. Griffin, we assigned a single point per event discovered 0.2 degrees from the path. No points were awarded if the path utilized a specific type of road, but the code HERE (link available later...) prioritized railroads. 
 
 ## Suggestions on maximizing score
