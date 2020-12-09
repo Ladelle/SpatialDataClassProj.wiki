@@ -15,11 +15,13 @@
   * [[MST]]
   * [[EXAMPLE 3]]
   * [[Connecting Cities to Roads]]
+  * [[Maximizing your score]]
 
 
 
 ### [[ISSUES TO WORK OUT]]
   * [[EXAMPLE 4]]
+  * [[Problems with the North American roads dataset]]
   
 
 
