@@ -16,6 +16,7 @@
   * [[EXAMPLE 3]]
   * [[Connecting Cities to Roads]]
   * [[Maximizing your score]]
+  * [[QGIS and visualizing data]]
 
 
 
