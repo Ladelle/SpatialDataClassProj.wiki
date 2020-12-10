@@ -17,6 +17,7 @@
   * [[Connecting Cities to Roads]]
   * [[Maximizing your score]]
   * [[QGIS and visualizing data]]
+  * [[Nearest Neighbor Queries and Their Applications]]
 
 
 
