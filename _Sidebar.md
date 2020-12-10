@@ -15,7 +15,7 @@
   * [[MST]]
   * [[EXAMPLE 3]]
   * [[Connecting Cities to Roads]]
-  * [[Maximizing your score]]
+  * [[Maximizing Your Score]]
   * [[QGIS and visualizing data]]
   * [[Nearest Neighbor Queries and Their Applications]]
 
