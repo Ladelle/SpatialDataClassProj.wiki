@@ -8,7 +8,7 @@
   * [[MAPBOX STUDIO]]
   
 * [[BACK END]]
-  * [[EXAMPLE 2]]
+  * [[ENVIRONMENT SETUP INFORMATION]]
   
 
 ### [[MORE INFORMATION]]
