@@ -18,9 +18,7 @@ Running Flask -For some odd reason I was getting errors that it couldn't find fi
 
 2. **LINUX**:
      * A Linux environment can be used with Ubuntu on a flash drive
-     * problems.
-     * good stuff.
-     * none
+
 
 3. Mac
   *Pip or brew for installing things works well. Not that if you are using Python 3  then for installing dependencies you'll need to use pip3. 
