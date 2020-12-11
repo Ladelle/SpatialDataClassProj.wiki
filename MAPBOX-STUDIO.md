@@ -11,7 +11,7 @@
 
 # REQUIREMENT? 
   * Go to your mapbox studio account and scroll down to  **Access Token** and copy the token and make sure you keep this safe.
-   You will need this token to access different styles and accessories in mapbox. It will look something like this ** pk.eyJ1IjoibGFkgfdsgwiYSI6ImfdgdfsgdsgdB3a3ggjfgdngkjndgkfdkgnfkgndfkgnkfdngkwHkuN_fFXfgdfsgdY6tIhQ**
+   You will need this token to access different styles and accessories in mapbox. It will look something like this **pk.eyJ1IjoibGFkgfdsgwiYSI6ImfdgdfsgdsgdB3a3ggjfgdngkjndgkfdkgnfkgndfkgnkfdngkwHkuN_fFXfgdfsgdY6tIhQ**
       * text.
 
 
