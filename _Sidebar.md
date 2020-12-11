@@ -13,7 +13,6 @@
 
 ### [[MORE INFORMATION]]
   * [[MST]]
-  * [[EXAMPLE 3]]
   * [[Connecting Cities to Roads]]
   * [[Maximizing Your Score]]
   * [[QGIS and visualizing data]]
