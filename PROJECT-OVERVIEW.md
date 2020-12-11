@@ -11,7 +11,7 @@
 BROKEN AND WHAT IS ALL GOOD.
 * [DR.GRIFFIN PROJECT INFORMATION](https://github.com/rugbyprof/5443-Spatial-Data-Structures/tree/master/Assignments/A05/SpatProjectPart2):  THE ORIGIN
 * [CLASS PROJECT MAIN FOLDER](https://github.com/Ladelle/SpatialDataClassProj):  THE OTHER 
-*[SHORTEST PATH](https://github.com/Pirhomega/5443-Spatial-DS-Matamoros/tree/master/Assignments/A05)
+* [SHORTEST PATH](https://github.com/Pirhomega/5443-Spatial-DS-Matamoros/tree/master/Assignments/A05)
 
 
 
