@@ -6,7 +6,7 @@
   * Javascript
   * HTML
   * Mapbox 
-  * [Portman Repository] (https://github.com/portofportlandgis/portmap)  stuff stuff
+  * [Portman Repository](https://github.com/portofportlandgis/portmap)  
 
 
 
