@@ -9,12 +9,13 @@
 
 
 
-# What Are The Limitations OF ....? 
-  * **STUFF**:
+# REQUIREMENT? 
+  *Go to your mapbox studio account and scroll down to  **Access Token** and copy the token and make sure you keep this safe.
+   You will need this token to access different styles and accessories in mapbox.
       * text.
 
 
-#Terminology:
+# Terminology:
 * **stuff** : Text.  
     * Examples of **stuff**: Text.
 * **Mapping**: Text.
