@@ -3,6 +3,7 @@
 <sup>Updated By: AUTHOR</sup>
 
 # FRONT END 
+* The Front End is the Visual aspect of this project. This is where the map is showcased.
   * Javascript
   * HTML
   * Mapbox 
