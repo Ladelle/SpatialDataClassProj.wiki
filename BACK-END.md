@@ -6,7 +6,7 @@
 
 * The Back End consists of an API, we used flask. 
 * The **flask_app.py** is the Back End and it consists of functions and data that is transferred to the front end. 
-* The IDE used is ** Visual Studio Code ** and the plugins added is **Live Server** , **pretty format** and **GEO DATA VIEWER**.
+* The IDE used is **Visual Studio Code** and the plugins added is **Live Server** , **pretty format** and **GEO DATA VIEWER**.
 * The host used was the **localhost** and the port used was **8080**.
    **bold text** The words you shall write here **yay** text text stuff stuff
 
