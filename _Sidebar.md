@@ -21,7 +21,6 @@
 
 
 ### [[ISSUES TO WORK OUT]]
-  * [[EXAMPLE 4]]
   * [[Problems with the North American Roads Dataset]]
   
 
