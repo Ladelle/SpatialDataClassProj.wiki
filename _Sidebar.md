@@ -3,8 +3,6 @@
 ### [[PROJECT OVERVIEW]]
 
 * [[FRONT END ]]
-
-  * [[EXAMPLE 1]]
   * [[MAPBOX STUDIO]]
   
 * [[BACK END]]
