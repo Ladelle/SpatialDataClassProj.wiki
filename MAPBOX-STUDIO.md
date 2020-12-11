@@ -1,9 +1,9 @@
-## EXAMPLE 1
+## MAPBOX STUDIO
 #### Updated: 07 December 2020 @ 11:11
-<sup>Updated By: AUTHOR</sup>
+<sup>Updated By: LADELLE</sup>
 
-# TITLE!
-   **bold text** The words you shall write here **yay** text text stuff stuff
+# WEBSITE
+   [MAPBOX STUDIO](https://studio.mapbox.com/)
 
 
 
