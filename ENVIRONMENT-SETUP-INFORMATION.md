@@ -20,12 +20,17 @@ Running Flask -For some odd reason I was getting errors that it couldn't find fi
 
 
 2. **LINUX**:
+     * A Linux environment can be used with Ubuntu on a flash drive
      * problems.
      * good stuff.
      * none
 
 3. Mac
-Pip or brew for installing things works well. Not that if you are using Python 3  then for installing dependencies you'll need to use pip3. We switched to the CS2 server on the Mac but that crashed a bit too often so I went back to trying to get everything up and running in the Windows .If all else fails, clear cache.
+  *Pip or brew for installing things works well. Not that if you are using Python 3  then for installing dependencies you'll need to use pip3. 
+  *We switched to the CS2 server on the Mac but that crashed a bit too often so I went back to trying to get everything up and running in the Windows.
+  *Make sure that your computer does not have multiple versions of python.
+  *If all else fails, clear cache.
+
 
 Helpful Links:
 [PYENV](https://towardsdatascience.com/managing-virtual-environment-with-pyenv-ae6f3fb835f8)
