@@ -2,54 +2,13 @@
 #### Updated: 07 December 2020 @ 11:11
 <sup>Updated By: AUTHOR</sup>
 
-# TITLE!
-   **bold text** The words you shall write here **yay** text text stuff stuff
+# MORE INFORMATION
+[MST](https://github.com/Ladelle/SpatialDataClassProj/wiki/MST)
+[Connection Cities to Roads](https://github.com/Ladelle/SpatialDataClassProj/wiki/Connecting-Cities-to-Roads)
+[Maximizing Your Score](https://github.com/Ladelle/SpatialDataClassProj/wiki/Maximizing-Your-Score)
+[QGIS and Visualizing data](https://github.com/Ladelle/SpatialDataClassProj/wiki/QGIS-and-visualizing-data)
+[Nearest Neighbor Queries and Their Applications](https://github.com/Ladelle/SpatialDataClassProj/wiki/Nearest-Neighbor-Queries-and-Their-Applications)
 
-
-
-# Title2! -- name it whatever 
-## Example: 
-
-1. step 1
-2. step2 **java** stuff **html**. 
-3. more steps.
-
-* more stuff!
-     * more stuff.
-* more stuff?
-     * more stuff.
-
-
-
-# What Are The Limitations OF ....? 
-  * **STUFF**:
-      * text.
-
-# SYSTEMS TO USE?
-* Most LINUX allows users to .... EVERYTHING.
-<img src="https://cs2.msutexas.edu/~opsysuser/images/pic5windows.png" >
-
-1. **Windows** : 
-    * problems.
-    * good stuff.
-    * none
-
-
-
-
-2. **LINUX**:
-     * problems.
-     * good stuff.
-     * none
-
-
-
-#Terminology:
-* **stuff** : Text.  
-    * Examples of **stuff**: Text.
-* **Mapping**: Text.
-* **stuff**: Text. 
-     
 ## Check Out OTHER USEFUL LINKS For Detail: 
 * [FRONT END](https://github.com/Ladelle/SpatialDataClassProj/wiki/FRONT-END)
 * [BACK END](https://github.com/Ladelle/SpatialDataClassProj/wiki/BACK-END)
@@ -58,7 +17,3 @@
 * [HOME](https://github.com/Ladelle/SpatialDataClassProj/wiki)
 
 
-# Sources USED:
-EXAMPLES --- can edit
-1. [Enterprise Storage ](https://www.enterprisestorageforum.com/storage-hardware/virtual-memory.html)
-2. [Geeks for Geeks](https://www.geeksforgeeks.org/virtual-memory-in-operating-system/)
