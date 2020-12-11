@@ -29,7 +29,7 @@
          * Blank
 * Depending on your template choice choose the variation type. and if applies the variation. 
      * Choices:
-         * For ** Basic ** --> Base,Chilled, Galaxy, Overcast, Seashore and Spring
+         * For **Basic** --> Base,Chilled, Galaxy, Overcast, Seashore and Spring
          * Monochrome
          * Streets
          * Outdoors
@@ -46,7 +46,7 @@
 * [BACK END](https://github.com/Ladelle/SpatialDataClassProj/wiki/BACK-END): THE API PART
 * [MORE INFORMATION](https://github.com/Ladelle/SpatialDataClassProj/wiki/MORE-INFORMATION)  
 * [ISSUES TO WORK OUT](https://github.com/Ladelle/SpatialDataClassProj/wiki/ISSUES-TO-WORK-OUT)
-BROKEN AND WHAT IS ALL GOOD. -- can edit
+BROKEN AND WHAT IS ALL GOOD.
 * [DR.GRIFFIN PROJECT INFORMATION](https://github.com/rugbyprof/5443-Spatial-Data-Structures/tree/master/Assignments/A05/SpatProjectPart2)
 * [CLASS PROJECT MAIN FOLDER](https://github.com/Ladelle/SpatialDataClassProj)
 
