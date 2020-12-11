@@ -7,7 +7,8 @@
 * [ISSUES TO WORK OUT](https://github.com/Ladelle/SpatialDataClassProj/wiki/ISSUES-TO-WORK-OUT):   WHAT WAS FIXED, WHAT IS 
 BROKEN AND WHAT IS ALL GOOD.
 * [DR.GRIFFIN PROJECT INFORMATION](https://github.com/rugbyprof/5443-Spatial-Data-Structures/tree/master/Assignments/A05/SpatProjectPart2):  THE ORIGIN
-* [CLASS PROJECT MAIN FOLDER](https://github.com/Ladelle/SpatialDataClassProj):  
+* [CLASS PROJECT MAIN FOLDER](https://github.com/Ladelle/SpatialDataClassProj)
+* [SHORTEST PATH](https://github.com/Pirhomega/5443-Spatial-DS-Matamoros/tree/master/Assignments/A05) 
 
 
 
